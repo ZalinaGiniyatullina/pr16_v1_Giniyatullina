@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{025C1F56-2650-45E3-9D8E-100233A821B8}|pr16_v1_Giniyatullina.csproj|c:\\users\\79678\\desktop\\\u0434\u0437\\\u0440\u043C\u043F_\u043C\u0438\u0440\u043E\u0448\\pr16_v1_giniyatullina\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{025C1F56-2650-45E3-9D8E-100233A821B8}|pr16_v1_Giniyatullina.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{025C1F56-2650-45E3-9D8E-100233A821B8}|pr16_v1_Giniyatullina.csproj|C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{025C1F56-2650-45E3-9D8E-100233A821B8}|pr16_v1_Giniyatullina.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T07:46:59.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\79678\\Desktop\\\u0434\u0437\\\u0420\u041C\u041F_\u041C\u0418\u0420\u041E\u0428\\pr16_v1_Giniyatullina\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAADwv3YAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T07:46:56.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
